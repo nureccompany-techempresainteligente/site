@@ -49,6 +49,26 @@ window.NR_TRACK={metaPixel:'',ga4:''};
 .nr-ck button.on{background:#008abd;border-color:#008abd}
 </style>
 <style id="mob-hero3">
+.mob{display:none}
+#diagnostico form{scroll-margin-top:16px}
+@media (max-width:760px){
+ .dsk{display:none}.mob{display:inline}
+ #intro .in-sub{display:none!important}
+ #intro .in-stage{min-height:100%;justify-content:center!important;align-items:center!important;align-content:center!important;gap:16px!important}
+ #intro .in-copy{align-items:center!important;text-align:center!important;margin:0 auto}
+ #intro .in-title{text-align:center}
+ .nc-stats{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:10px!important;padding-top:28px!important}
+ .nc-stats b{font-size:34px!important}
+ .nc-stats>div>span{display:block;font-size:12.5px!important;line-height:1.35;margin-top:4px}
+ .v-feat{text-align:left!important;gap:14px!important;max-width:520px}
+ .v-feat>div{display:grid;grid-template-columns:44px 1fr;column-gap:14px;align-items:start;padding:16px;border-radius:14px;background:rgba(255,255,255,.035);border:1px solid rgba(255,255,255,.08)}
+ .v-feat .vf-ic{grid-row:span 2;width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:linear-gradient(135deg,#01435c,#008abd)}
+ .v-feat .vf-ic svg{width:22px;height:22px;color:#fff}
+ .v-feat b{font-size:18px!important}
+ .v-feat p{margin:4px 0 0!important;max-width:none!important;font-size:14.5px}
+}
+.v-feat .vf-ic{display:none}
+@media (max-width:760px){.v-feat .vf-ic{display:grid}}
 .more-grid{grid-template-columns:minmax(0,1fr)!important}
 .mf-port .mf-title{letter-spacing:.03em!important;line-height:1.06!important;font-size:clamp(30px,3.4vw,50px)!important}
 .mf-port .mf-logos{grid-template-columns:repeat(6,minmax(0,1fr))!important}
@@ -1104,7 +1124,7 @@ show(0);raf=requestAnimationFrame(loop);
 
     <div id="pos-row" class="pos-row" style="display:flex;flex-wrap:wrap;gap:40px;margin-top:72px;align-items:flex-start">
       <div class="pos-left" style="flex:1 1 460px;min-width:0;position:relative">
-      <p class="rv" style="margin:0;font-size:19px;line-height:1.7;color:#b4c0c6">Sem posicionamento claro, a marca vira mais uma na rolagem. O cliente não entende por que ela vale mais, então compara pelo único critério que sobra: o preço. E quem compete só por preço trabalha mais para ganhar menos.</p>
+      <p class="rv" style="margin:0;font-size:19px;line-height:1.7;color:#b4c0c6"><span class="dsk">Sem posicionamento claro, a marca vira mais uma na rolagem. O cliente não entende por que ela vale mais, então compara pelo único critério que sobra: o preço. E quem compete só por preço trabalha mais para ganhar menos.</span><span class="mob">Sem posicionamento, sua marca vira mais uma. O cliente compara só pelo preço, e quem compete por preço ganha menos.</span></p>
       <svg class="pos-arrow" viewBox="0 0 260 170" fill="none" aria-hidden="true">
         <path class="ar-path" pathLength="1" d="M252 22 C 200 10, 150 30, 150 70 C 150 104, 196 102, 190 80 C 184 58, 130 70, 96 110 C 78 132, 62 146, 44 156" stroke="#ace8ff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path>
         <path class="ar-head" d="M58 140 L 42 157 L 64 160" stroke="#ace8ff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path>
@@ -1124,7 +1144,7 @@ show(0);raf=requestAnimationFrame(loop);
         <div class="news-meta"><span>Vendas</span><span>Leitura de 1 min</span></div>
         <h3 class="h" style="font-size:clamp(26px,2.4vw,34px);line-height:1.08;color:#011f2c;margin-top:16px">Marcas consistentes faturam até <span class="grad"><span data-n="e">0</span>% mais</span>, aponta pesquisa</h3>
         <div style="display:flex;gap:18px;align-items:flex-start;margin-top:16px">
-          <p style="flex:1;margin:0;font-size:15px;line-height:1.6;color:#33434b">Estudo com mais de 200 empresas de diversos setores mostra que manter a mesma identidade, mensagem e tom em todos os canais pode aumentar o faturamento em até <span data-n="e">0</span>%. Quem muda a cada publicação deixa dinheiro na mesa.</p>
+          <p style="flex:1;margin:0;font-size:15px;line-height:1.6;color:#33434b"><span class="dsk">Estudo com mais de 200 empresas de diversos setores mostra que manter a mesma identidade, mensagem e tom em todos os canais pode aumentar o faturamento em até <span data-n="e">0</span>%. Quem muda a cada publicação deixa dinheiro na mesa.</span><span class="mob">Mais de 200 empresas: manter a mesma identidade em todos os canais aumenta o faturamento em até <span data-n="e">0</span>%.</span></p>
           <div class="news-chart" aria-hidden="true">
             <div class="nc-col"><span class="nc-bar" style="height:68%"></span><small>Sem padrão</small></div>
             <div class="nc-col"><span class="nc-bar on" style="height:92%"></span><small>Consistente</small></div>
@@ -1146,7 +1166,7 @@ show(0);raf=requestAnimationFrame(loop);
           A jornada de crescimento
         </div>
         <h2 class="h" style="font-size:clamp(36px,5vw,70px);max-width:980px">Onde sua marca está. <span style="display:block;background:linear-gradient(90deg,#ace8ff,#008abd);-webkit-background-clip:text;background-clip:text;color:transparent">E onde ela pode chegar.</span></h2>
-        <p style="margin:0;max-width:700px;font-size:18px;line-height:1.65;color:#b4c0c6">Venda é a última etapa, não a primeira. Marcas que crescem de forma sustentável constroem cada degrau antes de pedir a compra. Clique em cada etapa para ver o que acontece nela.</p>
+        <p style="margin:0;max-width:700px;font-size:18px;line-height:1.65;color:#b4c0c6"><span class="dsk">Venda é a última etapa, não a primeira. Marcas que crescem de forma sustentável constroem cada degrau antes de pedir a compra. Clique em cada etapa para ver o que acontece nela.</span><span class="mob">Venda é a última etapa. Quem cresce constrói cada degrau antes. Toque em cada etapa para ver.</span></p>
       </div>
 
       <div class="jy-card" style="margin-top:48px;border-radius:30px;border:1px solid rgba(255,255,255,.1);background:radial-gradient(120% 120% at 100% 0%,#0b2633 0%,#071116 45%,#050708 100%);padding:clamp(16px,2.4vw,32px) clamp(16px,2.4vw,32px) clamp(48px,9vw,128px)">
@@ -1255,7 +1275,7 @@ show(0);raf=requestAnimationFrame(loop);
     </div>
     <div style="display:flex;flex-direction:column;align-items:center;text-align:center;gap:24px">
       <h2 class="h" style="max-width:900px;font-size:clamp(38px,5.2vw,74px)">Um plano para cada <span class="grad">momento da sua marca.</span></h2>
-      <p  style="max-width:640px;margin:0;font-size:18px;line-height:1.65;color:#3b4a52">Da empresa que está começando a estruturar o digital à marca que quer transformar o Instagram em canal de aquisição.</p>
+      <p  style="max-width:640px;margin:0;font-size:18px;line-height:1.65;color:#3b4a52"><span class="dsk">Da empresa que está começando a estruturar o digital à marca que quer transformar o Instagram em canal de aquisição.</span><span class="mob">Do negócio que está começando à marca que quer vender pelo Instagram.</span></p>
     </div>
 
     <div class="svc-grid" style="margin-top:64px">
@@ -1265,7 +1285,7 @@ show(0);raf=requestAnimationFrame(loop);
           <span style="display:inline-block;padding:7px 14px;border-radius:999px;background:rgba(255,255,255,.12);font-size:13px;letter-spacing:.06em">MAIS COMPLETO</span>
           <h3 class="h" style="font-size:clamp(40px,4.6vw,64px);margin-top:20px;color:#ffffff">Marketing 4D</h3>
           <p style="margin:10px 0 0;font-size:15px;color:#ace8ff;letter-spacing:.03em">Marketing + Publicidade + Tráfego Pago + Análise de Dados</p>
-          <p style="margin:22px 0 0;font-size:18px;line-height:1.6;color:#e7f4fa">Unimos estratégia, conteúdo e mídia paga para transformar o digital da sua empresa em um canal real de aquisição e crescimento, com resultados mensuráveis.</p>
+          <p style="margin:22px 0 0;font-size:18px;line-height:1.6;color:#e7f4fa"><span class="dsk">Unimos estratégia, conteúdo e mídia paga para transformar o digital da sua empresa em um canal real de aquisição e crescimento, com resultados mensuráveis.</span><span class="mob">Estratégia, conteúdo e mídia paga para o digital virar canal de vendas, com resultado medido.</span></p>
           <p style="margin:16px 0 0;font-size:15px;line-height:1.6;color:#b9dceb"><strong style="color:#ffffff;font-weight:400">Para quem:</strong> empresas que já entenderam que publicar não é suficiente e querem o digital como ferramenta de vendas.</p>
           <a class="btn" href="#diagnostico" style="margin-top:28px;background:#ffffff;color:#000a0d">Quero o Marketing 4D</a>
         </div>
@@ -1283,7 +1303,7 @@ show(0);raf=requestAnimationFrame(loop);
         <span class="rec-badge"><svg width="14" height="14" viewBox="0 0 24 24" fill="#ffffff" aria-hidden="true"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7L12 17.3 5.8 20.9l1.6-7L2 9.2l7.1-.6z"></path></svg>RECOMENDADO</span>
         <h3 class="h" style="font-size:30px">Marketing de Conteúdo</h3>
         <p style="margin:8px 0 0;font-size:14px;color:#01435c;letter-spacing:.03em">Publicidade + Marketing + AudioVisual</p>
-        <p style="margin:18px 0 0;line-height:1.6;color:#3b4a52">Presença digital profissional e alinhada ao posicionamento, para sua empresa ser percebida, lembrada e reconhecida. Prioridade em comunicação e marca.</p>
+        <p style="margin:18px 0 0;line-height:1.6;color:#3b4a52"><span class="dsk">Presença digital profissional e alinhada ao posicionamento, para sua empresa ser percebida, lembrada e reconhecida. Prioridade em comunicação e marca.</span><span class="mob">Presença profissional e alinhada ao posicionamento, para sua marca ser lembrada.</span></p>
         <p class="rec-why">Constância de conteúdo e construção de marca: a base para vender mais.</p>
         <ul style="list-style:none;padding:0;margin:20px 0 0;display:flex;flex-direction:column;gap:9px;font-size:15px">
           <li style="display:flex;gap:10px;align-items:center"><span style="width:6px;height:6px;border-radius:50%;background:#008abd;flex:none"></span>4 vídeos e 4 artes por mês</li>
@@ -1297,7 +1317,7 @@ show(0);raf=requestAnimationFrame(loop);
       <article class="card" style="border:1px solid #e3e2e0;border-radius:26px;padding:32px;background:#f6f6f5;display:flex;flex-direction:column">
         <h3 class="h" style="font-size:30px">Marketing Ads</h3>
         <p style="margin:8px 0 0;font-size:14px;color:#01435c;letter-spacing:.03em">Tráfego Pago + Análise de Dados + AudioVisual</p>
-        <p style="margin:18px 0 0;line-height:1.6;color:#3b4a52">Campanhas planejadas, configuradas e otimizadas com criativos produzidos pela NuRec, para colocar sua empresa diante das pessoas certas e gerar oportunidades.</p>
+        <p style="margin:18px 0 0;line-height:1.6;color:#3b4a52"><span class="dsk">Campanhas planejadas, configuradas e otimizadas com criativos produzidos pela NuRec, para colocar sua empresa diante das pessoas certas e gerar oportunidades.</span><span class="mob">Campanhas com criativos da NuRec para sua empresa chegar às pessoas certas.</span></p>
         <ul style="list-style:none;padding:0;margin:20px 0 0;display:flex;flex-direction:column;gap:9px;font-size:15px">
           <li style="display:flex;gap:10px;align-items:center"><span style="width:6px;height:6px;border-radius:50%;background:#008abd;flex:none"></span>Gestão e otimização de campanhas</li>
           <li style="display:flex;gap:10px;align-items:center"><span style="width:6px;height:6px;border-radius:50%;background:#008abd;flex:none"></span>2 vídeos por mês para anúncios</li>
@@ -1310,7 +1330,7 @@ show(0);raf=requestAnimationFrame(loop);
       <article class="card" style="border:1px solid #e3e2e0;border-radius:26px;padding:32px;background:#f6f6f5;display:flex;flex-direction:column">
         <h3 class="h" style="font-size:30px">Marketing Flow</h3>
         <p style="margin:8px 0 0;font-size:14px;color:#01435c;letter-spacing:.03em">Publicidade + Marketing + AudioVisual (base)</p>
-        <p style="margin:18px 0 0;line-height:1.6;color:#3b4a52">O essencial para manter sua empresa presente no digital com qualidade e consistência. Ideal para quem está começando a estruturar a presença.</p>
+        <p style="margin:18px 0 0;line-height:1.6;color:#3b4a52"><span class="dsk">O essencial para manter sua empresa presente no digital com qualidade e consistência. Ideal para quem está começando a estruturar a presença.</span><span class="mob">O essencial para sua empresa estar no digital com qualidade e constância.</span></p>
         <ul style="list-style:none;padding:0;margin:20px 0 0;display:flex;flex-direction:column;gap:9px;font-size:15px">
           <li style="display:flex;gap:10px;align-items:center"><span style="width:6px;height:6px;border-radius:50%;background:#008abd;flex:none"></span>2 vídeos e 2 artes por mês</li>
           <li style="display:flex;gap:10px;align-items:center"><span style="width:6px;height:6px;border-radius:50%;background:#008abd;flex:none"></span>Organização do perfil</li>
@@ -1348,7 +1368,7 @@ show(0);raf=requestAnimationFrame(loop);
     </div>
     <div style="display:flex;flex-direction:column;align-items:center;text-align:center;gap:24px">
       <h2 class="h rv" style="max-width:900px;font-size:clamp(38px,5.2vw,74px)">Organização é o que sustenta o resultado.</h2>
-      <p class="rv" style="max-width:660px;margin:0;font-size:18px;line-height:1.65;color:#b4c0c6">Com etapas bem definidas, o conteúdo deixa de ser feito às pressas e passa a ser construído com clareza, coerência e foco em resultado.</p>
+      <p class="rv" style="max-width:660px;margin:0;font-size:18px;line-height:1.65;color:#b4c0c6"><span class="dsk">Com etapas bem definidas, o conteúdo deixa de ser feito às pressas e passa a ser construído com clareza, coerência e foco em resultado.</span><span class="mob">Com etapas definidas, o conteúdo deixa de ser feito às pressas e ganha foco em resultado.</span></p>
     </div>
 
     <div id="ciclo" class="tl" style="margin-top:80px">
@@ -1400,7 +1420,7 @@ show(0);raf=requestAnimationFrame(loop);
         Como a NuRec funciona
       </div>
       <h2 class="h rv" style="max-width:940px;font-size:clamp(38px,5.2vw,74px)">Seis núcleos. Um único resultado: <span class="grad">o seu.</span></h2>
-      <p class="rv" style="max-width:700px;margin:0;font-size:18px;line-height:1.65;color:#3b4a52">Cada núcleo tem profissionais dedicados, e todos trabalham conectados na mesma estratégia. Em vez de juntar freelancers separados, você tem uma operação inteira olhando para o mesmo objetivo.</p>
+      <p class="rv" style="max-width:700px;margin:0;font-size:18px;line-height:1.65;color:#3b4a52"><span class="dsk">Cada núcleo tem profissionais dedicados, e todos trabalham conectados na mesma estratégia. Em vez de juntar freelancers separados, você tem uma operação inteira olhando para o mesmo objetivo.</span><span class="mob">Profissionais dedicados em cada núcleo, todos na mesma estratégia e no mesmo objetivo: o seu.</span></p>
     </div>
     <div class="nc-map">
       <svg class="nc-lines" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><line class="nc-ln ln0" x1="50.0" y1="14.0" x2="50" y2="50"></line><line class="nc-ln ln1" x1="82.9" y1="32.0" x2="50" y2="50"></line><line class="nc-ln ln2" x1="82.9" y1="68.0" x2="50" y2="50"></line><line class="nc-ln ln3" x1="50.0" y1="86.0" x2="50" y2="50"></line><line class="nc-ln ln4" x1="17.1" y1="68.0" x2="50" y2="50"></line><line class="nc-ln ln5" x1="17.1" y1="32.0" x2="50" y2="50"></line></svg>
@@ -1440,7 +1460,7 @@ show(0);raf=requestAnimationFrame(loop);
     </div>
     <div id="nc-stats" class="nc-stats">
       <div><b class="h grad"><span data-n="j">0</span></b><span>núcleos integrados</span></div>
-      <div><b class="h grad">+<span data-n="k">0</span></b><span>profissionais na operação</span></div>
+      <div><b class="h grad"><span data-n="k">0</span></b><span>profissionais na operação</span></div>
       <div><b class="h grad"><span data-n="l">0</span></b><span>estratégia para a sua marca</span></div>
     </div>
     <div class="tm-cta"><button type="button" class="btn btn-pri shine tm-open" id="tmOpen"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M22 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"></path></svg>Conheça o time</button></div>
@@ -1458,7 +1478,7 @@ show(0);raf=requestAnimationFrame(loop);
         Tecnologia própria
       </div>
       <h2 class="h rv" style="max-width:980px;font-size:clamp(38px,5.2vw,74px)">Tudo num só sistema. <span style="background:linear-gradient(90deg,#ace8ff,#008abd);-webkit-background-clip:text;background-clip:text;color:transparent">Inclusive para você.</span></h2>
-      <p class="rv" style="max-width:700px;margin:0;font-size:18px;line-height:1.65;color:#b4c0c6">Cada núcleo, entrega e prazo da NuRec roda num sistema próprio, acompanhado todos os dias. Você entra com o @ da sua marca, vê e baixa seus relatórios quando quiser. E na área do cliente você tem acesso a todos os seus dados e ao seu diagnóstico.</p>
+      <p class="rv" style="max-width:700px;margin:0;font-size:18px;line-height:1.65;color:#b4c0c6"><span class="dsk">Cada núcleo, entrega e prazo da NuRec roda num sistema próprio, acompanhado todos os dias. Você entra com o @ da sua marca, vê e baixa seus relatórios quando quiser. E na área do cliente você tem acesso a todos os seus dados e ao seu diagnóstico.</span><span class="mob">Tudo da NuRec roda num sistema próprio. Na área do cliente você acessa seus dados, relatórios e diagnóstico.</span></p>
     </div>
 
     <div class="vid rv" role="img" aria-label="Demonstração em vídeo do sistema NuRec com dados fictícios: painel da operação, acesso do cliente, relatório para baixar e área do cliente com dados e diagnóstico">
@@ -1533,10 +1553,10 @@ show(0);raf=requestAnimationFrame(loop);
     </div>
 
     <div class="v-feat">
-      <div class="rv"><b class="h">Painel da operação</b><p>Cada núcleo com metas, prazos e pendências acompanhados todos os dias.</p></div>
+      <div class="rv"><span class="vf-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/></svg></span><b class="h">Painel da operação</b><p>Cada núcleo com metas, prazos e pendências acompanhados todos os dias.</p></div>
       
-      <div class="rv"><b class="h">Portal do cliente</b><p>Você entra com o @ da sua marca, acompanha e baixa seus relatórios mensais em PDF.</p></div>
-      <div class="rv"><b class="h">Dados e diagnóstico</b><p>Na área do cliente você acessa todos os seus dados e o diagnóstico completo da sua marca, sempre atualizados.</p></div>
+      <div class="rv"><span class="vf-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></span><b class="h">Portal do cliente</b><p>Você entra com o @ da sua marca, acompanha e baixa seus relatórios mensais em PDF.</p></div>
+      <div class="rv"><span class="vf-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20h18"/><path d="M6 16v-5M11 16V7M16 16v-8M21 16V4"/></svg></span><b class="h">Dados e diagnóstico</b><p>Na área do cliente você acessa todos os seus dados e o diagnóstico completo da sua marca, sempre atualizados.</p></div>
     </div>
     <div class="res-close rv">
       <span class="res-line" aria-hidden="true"></span>
@@ -1559,7 +1579,7 @@ show(0);raf=requestAnimationFrame(loop);
         Nossa área de atuação
       </div>
       <h2 class="h rv" style="font-size:clamp(38px,5vw,70px)">De Caruaru a Recife, por toda a Mata Sul.</h2>
-      <p class="rv" style="margin:24px 0 0;font-size:18px;line-height:1.65;color:#3b4a52">Temos clientes espalhados pelo Agreste, pela Região Metropolitana do Recife e pela Mata Sul de Pernambuco. Estamos perto o bastante para gravar dentro do seu negócio, e preparados para levar a sua marca além da região.</p>
+      <p class="rv" style="margin:24px 0 0;font-size:18px;line-height:1.65;color:#3b4a52"><span class="dsk">Temos clientes espalhados pelo Agreste, pela Região Metropolitana do Recife e pela Mata Sul de Pernambuco. Estamos perto o bastante para gravar dentro do seu negócio, e preparados para levar a sua marca além da região.</span><span class="mob">Clientes no Agreste, no Recife e na Mata Sul. Perto para gravar no seu negócio, prontos para ir além.</span></p>
       <div class="rv cities" role="group" aria-label="Escolha uma cidade"><div class="cg"><span class="cg-l">Agreste</span><div class="cg-w"><button type="button" class="chip-city" data-city="caruaru">Caruaru</button><button type="button" class="chip-city" data-city="bezerros">Bezerros</button><button type="button" class="chip-city" data-city="gravata">Gravatá</button><button type="button" class="chip-city" data-city="vitoria">Vitória de Santo Antão</button></div></div><div class="cg"><span class="cg-l">Grande Recife</span><div class="cg-w"><button type="button" class="chip-city" data-city="recife">Recife</button><button type="button" class="chip-city" data-city="jaboatao">Jaboatão dos Guararapes</button><button type="button" class="chip-city" data-city="cabo">Cabo de Santo Agostinho</button><button type="button" class="chip-city" data-city="ipojuca">Ipojuca</button></div></div><div class="cg"><span class="cg-l">Mata Sul</span><div class="cg-w"><button type="button" class="chip-city" data-city="escada">Escada</button><button type="button" class="chip-city" data-city="primavera">Primavera</button><button type="button" class="chip-city" data-city="amaraji">Amaraji</button><button type="button" class="chip-city" data-city="ribeirao">Ribeirão</button><button type="button" class="chip-city" data-city="cortes">Cortês</button><button type="button" class="chip-city" data-city="gameleira">Gameleira</button><button type="button" class="chip-city" data-city="sirinhaem">Sirinhaém</button><button type="button" class="chip-city" data-city="rioformoso">Rio Formoso</button><button type="button" class="chip-city" data-city="tamandare">Tamandaré</button><button type="button" class="chip-city" data-city="barreiros">Barreiros</button><button type="button" class="chip-city" data-city="sjcg">São José da Coroa Grande</button><button type="button" class="chip-city" data-city="aguapreta">Água Preta</button><button type="button" class="chip-city" data-city="joaquimnabuco">Joaquim Nabuco</button><button type="button" class="chip-city on" data-city="palmares">Palmares</button><button type="button" class="chip-city" data-city="xexeu">Xexéu</button><button type="button" class="chip-city" data-city="catende">Catende</button><button type="button" class="chip-city" data-city="belemdemaria">Belém de Maria</button><button type="button" class="chip-city" data-city="jaqueira">Jaqueira</button><button type="button" class="chip-city" data-city="maraial">Maraial</button><button type="button" class="chip-city" data-city="lagoadosgatos">Lagoa dos Gatos</button><button type="button" class="chip-city" data-city="saobenedito">São Benedito do Sul</button><button type="button" class="chip-city" data-city="quipapa">Quipapá</button></div></div></div>
           </div>
 
@@ -1641,7 +1661,7 @@ show(0);raf=requestAnimationFrame(loop);
         Diagnóstico Estratégico gratuito
       </div>
       <h2 class="h rv" style="font-size:clamp(40px,5.2vw,74px)">Vamos dar início a essa <span class="grad">nova era</span> no seu negócio?</h2>
-      <p class="rv" style="margin:26px 0 0;font-size:19px;line-height:1.65;color:#3b4a52">Em uma conversa de 30 minutos, analisamos sua presença digital e mostramos onde está a maior oportunidade. Você leva o diagnóstico, independente de fechar com a gente.</p>
+      <p class="rv" style="margin:26px 0 0;font-size:19px;line-height:1.65;color:#3b4a52"><span class="dsk">Em uma conversa de 30 minutos, analisamos sua presença digital e mostramos onde está a maior oportunidade. Você leva o diagnóstico, independente de fechar com a gente.</span><span class="mob">Em 30 minutos, analisamos seu digital e mostramos a maior oportunidade. O diagnóstico é seu, fechando ou não.</span></p>
       <ul class="rv" style="list-style:none;padding:0;margin:34px 0 0;display:flex;flex-direction:column;gap:16px;font-size:17px">
         <li style="display:flex;gap:14px;align-items:flex-start"><span style="flex:none;margin-top:8px;width:8px;height:8px;border-radius:50%;background:#008abd"></span>Leitura do seu posicionamento e de como o cliente enxerga sua marca</li>
         <li style="display:flex;gap:14px;align-items:flex-start"><span style="flex:none;margin-top:8px;width:8px;height:8px;border-radius:50%;background:#008abd"></span>Os gargalos que mais custam vendas hoje</li>
@@ -1722,7 +1742,7 @@ class DCLogic{constructor(p){this.props=p||{};this.state={}}setState(p){Object.a
 class Component extends DCLogic {
   constructor(props) {
     super(props);
-    this.final = { a: 60, b: 81, c: 87, d: 84, e: 33, f: 4, g: 1, h: 2, i: 3, j: 6, k: 10, l: 1 };
+    this.final = { a: 60, b: 81, c: 87, d: 84, e: 33, f: 4, g: 1, h: 2, i: 3, j: 6, k: 13, l: 1 };
     this.state = { city: 'palmares', step: 1, jy: false, arrow: false, play: false, strike: false, cyc: false, n: { a: 0, b: 0, c: 0, d: 0, e: 0, f: 0, g: 0, h: 0, i: 0, j: 0, k: 0, l: 0 } };
     this.timers = [];
   }
@@ -2009,7 +2029,7 @@ class Component extends DCLogic {
         if (wrap.style.display !== 'none') { wrap.style.display = 'none'; wrap.innerHTML = ''; document.documentElement.style.overflow = ''; document.body.style.overflow = ''; }
         const id = location.hash.slice(1);
         if (location.hash === '#/' || location.hash === '#topo') { window.scrollTo(0, 0); }
-        else if (id) { const el = document.getElementById(id); if (el) setTimeout(() => el.scrollIntoView(), 40); }
+        else if (id) { const el = id === 'diagnostico' ? (document.querySelector('#diagnostico form') || document.getElementById(id)) : document.getElementById(id); if (el) setTimeout(() => el.scrollIntoView({ block: 'start' }), 40); }
       }
     };
     window.__nrRoute = (h) => { if (location.hash === h) route(); else location.hash = h; };
@@ -2054,7 +2074,7 @@ class Component extends DCLogic {
       { id: 'quipapa', name: "Quipapá", x: '28.7%', y: '74.2%', region: 'MATA SUL', desc: "Na Mata Sul, nossa casa: prospecção, reuniões e produção audiovisual feitas dentro do negócio do cliente." }
     ];
     const sd = [
-      { num: 1, name: 'Início com a NuRec', x: '7%', y: '86.4%', what: 'A marca sai do improviso. Antes de aparecer mais, ela precisa saber quem é, para quem fala e por que é diferente.', nurec: 'Diagnóstico do negócio, organização do perfil (foto, biografia e destaques), definição de posicionamento e um planejamento com função para cada conteúdo.', kpi: 'Perfil completo, frequência de publicação e clareza da proposta de valor.', science: 'Sem posicionamento, o cliente compara pelo único critério que sobra: o preço. Diferenciação clara é o que permite cobrar mais.', src: 'Base: princípios de posicionamento de marca' },
+      { num: 1, name: 'Início com a NuRec', x: '7%', y: '86.4%', what: 'A marca sai do improviso. Antes de aparecer mais, ela precisa saber quem é, para quem fala e por que é diferente.', nurec: (innerWidth<=760?'Diagnóstico, perfil organizado, posicionamento e um plano com função para cada conteúdo.':'Diagnóstico do negócio, organização do perfil (foto, biografia e destaques), definição de posicionamento e um planejamento com função para cada conteúdo.'), kpi: 'Perfil completo, frequência de publicação e clareza da proposta de valor.', science: (innerWidth<=760?'Sem posicionamento, sobra o preço. Diferenciação é o que permite cobrar mais.':'Sem posicionamento, o cliente compara pelo único critério que sobra: o preço. Diferenciação clara é o que permite cobrar mais.'), src: 'Base: princípios de posicionamento de marca' },
       { num: 2, name: 'Visibilidade', x: '23%', y: '77.3%', what: 'A marca começa a ser vista pelas pessoas certas, com frequência suficiente para ser lembrada na hora da compra.', nurec: 'Reels estratégicos, tráfego pago segmentado e presença constante nos formatos que o algoritmo distribui.', kpi: 'Alcance, visualizações e novos seguidores dentro do público-alvo.', science: 'Marcas crescem quando são lembradas por mais pessoas no momento da compra, o que a pesquisa chama de disponibilidade mental. E 60% dos consumidores preferem comprar de marcas que já conhecem.', src: 'Byron Sharp, How Brands Grow (2010) · Nielsen (2012)' },
       { num: 3, name: 'Autoridade', x: '40%', y: '63.6%', what: 'O público passa a ver a marca como referência no que faz, não como mais uma opção.', nurec: 'Conteúdo educativo, bastidores do processo, provas de resultado e a voz de quem está à frente do negócio.', kpi: 'Salvamentos, compartilhamentos e perguntas chegando por direct e WhatsApp.', science: '81% dos consumidores dizem que precisam confiar na marca para comprar dela. Autoridade é confiança construída antes da venda.', src: 'Edelman Trust Barometer, In Brands We Trust? (2019)' },
       { num: 4, name: 'Identidade', x: '56%', y: '46.6%', what: 'A marca se torna reconhecível mesmo antes de o nome aparecer: cores, linguagem, formatos e tom consistentes.', nurec: 'Direção de arte, padrão visual nos vídeos e artes, tom de voz definido e consistência em todos os pontos de contato.', kpi: 'Reconhecimento, menções espontâneas e coerência entre perfil, anúncios e atendimento.', science: 'Ativos distintivos de marca, como cores e estilo próprios, ajudam o público a lembrar e reconhecer a marca. Apresentação consistente aumenta em 3 a 4 vezes a chance de visibilidade.', src: 'Jenni Romaniuk, Building Distinctive Brand Assets (2018) · Lucidpress (Marq)' },
@@ -2555,6 +2575,6 @@ if(document.documentElement.classList.contains('intro-on')){const mo=new Mutatio
 document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a||e.defaultPrevented)return;var h=a.getAttribute('href');if(!h||h.charAt(0)!=='#'||h.length<2)return;
  e.preventDefault();
  if(/^#(portfolio|dinheiro-na-mesa|privacidade|topo|\/)$/.test(h)){if(location.hash===h){dispatchEvent(new HashChangeEvent('hashchange'))}else{try{location.hash=h}catch(_){}} if(location.hash!==h&&window.__nrRoute)window.__nrRoute(h);return}
- var el=document.getElementById(h.slice(1));if(el)el.scrollIntoView({behavior:'smooth'});});
+ var el=h==='#diagnostico'?(document.querySelector('#diagnostico form')||document.getElementById('diagnostico')):document.getElementById(h.slice(1));if(el)el.scrollIntoView({behavior:'smooth',block:'start'});});
 </script>
 </body></html>
